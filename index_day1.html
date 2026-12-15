@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="My first HTML webpage created during Full Stack Java Development Workshop.">
+
+    <title>My First Webpage | HTML Day 1</title>
+
+    <link rel="icon" href="images/facebook (1).svg">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #263445;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #12345a;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        nav a {
+            color: #12345a;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #007bff;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000010;
+        }
+
+        h2 {
+            color: #12345a;
+            margin-bottom: 15px;
+        }
+
+        .hero-image {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            display: block;
+            margin: 20px auto;
+        }
+
+        .button {
+            display: inline-block;
+            background: #12345a;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .button:hover {
+            background: #007bff;
+             scrollbar-width: auto;
+        }
+
+        iframe, video {
+            width: 100%;
+            max-width: 650px;
+            border: none;
+            border-radius: 10px;
+            margin-top: 15px;
+            scrollbar-width: auto;
+        }
+
+        .map {
+            height: 350px;
+
+        }
+
+        footer {
+            background: #12345a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 24px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .section {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Welcome to My First Webpage</h1>
+        <p>My HTML Learning Journey | Day 1</p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#media">Media</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main class="container">
+
+        <!-- Heading Section -->
+        <section class="section" id="home">
+            <h2>HTML Heading and Text Formatting</h2>
+
+            <h1>Welcome to MET</h1>
+            <h2>Welcome to IOE</h2>
+            <h3>Computer Engineering Department</h3>
+            <h4>Welcome to SE-B</h4>
+
+            <p>
+                <i>Count your knowledge, not just your notebooks!</i>
+            </p>
+        </section>
+
+        <!-- Image Section -->
+        <section class="section" id="about">
+            <h2>Image Display</h2>
+
+            <p>Learning how to insert images using the HTML image tag.</p>
+
+            <img
+                src="images/maharaj.jpg"
+                alt="Chhatrapati Shivaji Maharaj"
+                class="hero-image">
+        </section>
+
+        <!-- Hyperlink Section -->
+        <section class="section">
+            <h2>Hyperlinks</h2>
+
+            <p>Learning how to connect external websites using anchor tags.</p>
+
+            <a href="https://developers.google.com/chart"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="button">
+                Explore Google Developers
+            </a>
+
+            <br><br>
+
+            <a href="https://wa.me/1XXXXXXXXXX"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="images/WhatsApp.svg.webp"
+                     alt="WhatsApp"
+                     width="45">
+            </a>
+        </section>
+
+        <!-- Scrolling Text -->
+        <section class="section">
+            <h2>CSS Animation</h2>
+
+            <marquee behavior="scroll" direction="left">
+                Welcome to Computer Engineering!
+            </marquee>
+        </section>
+
+        <!-- Map Section -->
+        <section class="section">
+            <h2>Google Maps Integration</h2>
+
+            <iframe src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d119980.7718779686!2d73.793536!3d19.9917568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x3bc2c423f6cfc085%3A0x8c7a775f03157001!2sK.E.%20Society's%20Rajarambapu%20Institute%20of%20Technology%20polytechnic%2C%20S.%20No.%2035%2C%20Rajarambapu%20Institute%20Of%20Technology%20Polytechnic%2C%204%2C%20Wadgaon%20Shinde%20Road%2C%20Lohgaon%2C%20Pune%2C%20Maharashtra%20411047!3m2!1d18.6129736!2d73.942391!5e0!3m2!1sen!2sin!4v1797238642201!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+            <a>
+    <img src="images/map-pin.svg" alt="" width="30px" height="30px">
+</a>
+
+        </section>
+
+        <!-- Video and Audio -->
+        <section class="section" id="media">
+            <h2>Multimedia Integration</h2>
+
+            <h3>Video</h3>
+
+            <video controls>
+                <source src="video/video.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <h3>Audio</h3>
+
+            <audio controls>
+                <source src="audio/my audio.ogg" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+        <!-- PDF Section -->
+        <section class="section">
+            <h2>PDF Integration</h2>
+
+            <p>Learning how to link PDF documents to a webpage.</p>
+
+            <a href="pdf/DFH micro.pdf"
+               target="_blank"
+               class="button">
+                Open PDF Document
+            </a>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+            <h2>Learning Summary</h2>
+
+            <p>
+                This webpage represents my first hands-on practice
+                with HTML during the Full Stack Java Development Workshop.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Created as part of my HTML Learning Journey | 2026</p>
+        <p>Keep Learning. Keep Building.</p>
+    </footer>
+
+</body>
+</html>
